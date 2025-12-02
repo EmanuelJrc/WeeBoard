@@ -4,6 +4,9 @@ A modern, feature-rich soundboard application for playing sound effects, music c
 
 ![Soundboard Screenshot](https://img.shields.io/badge/status-active-brightgreen) ![License](https://img.shields.io/badge/license-MIT-green)
 
+<img width="1394" height="892" alt="image" src="https://github.com/user-attachments/assets/ad294ad2-00b1-4bce-b4f1-9575230fcfb8" />
+
+
 ## ✨ Features
 
 - 🎯 **Easy Sound Management** - Browse and add sounds from your local folder
